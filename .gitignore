@@ -5,6 +5,7 @@
 
 # ── Firebase credentials (NEVER commit these) ──────────
 **/serviceAccountKey.json
+**/*serviceAccount*.json
 **/firebase_options.dart
 **/*.pem
 **/*.key

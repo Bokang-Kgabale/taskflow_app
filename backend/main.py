@@ -14,6 +14,7 @@ API docs (auto-generated):
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+import core.firebase  # Initializes Firebase Admin SDK
 from routers import auth, tasks
 
 # ── App instance ──────────────────────────────────────────────────────────────
